@@ -44,7 +44,7 @@ origin  https://github.com/Your_Username/x-admin-saksham-education.git (push)
 
 ### 4. Run the script
 - Move to the portal folder
-- To install Node modules, run the following command: 
+- To install Node modules, run the project using the following command: 
 
 
 ```sh
@@ -59,4 +59,9 @@ npm run dev
 yarn run dev
 ```
 
+- Move to the captcha-service folder run the following command
+```sh
+node app.js
+```
+we can see our console in [http://localhost:3000/](http://localhost:3000/)
 
